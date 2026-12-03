@@ -1,7 +1,7 @@
 %{?_javapackages_macros:%_javapackages_macros}
 Name:          ehcache-sizeof-agent
 Version:       1.0.1
-Release:       6.0%{?dist}
+Release:       6.1%{?dist}
 Summary:       Ehcache Size Of Agent
 License:       ASL 2.0
 URL:           https://www.terracotta.org/
